@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Note</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Add a New Note</h1>
+    <form method="POST" class="form">
+        <input type="text" name="title" placeholder="Note Title" required>
+        <textarea name="content" placeholder="Write your note here..." required></textarea>
+        <button type="submit">Save</button>
+    </form>
+    <a href="{{ url_for('index') }}" class="btn back">⬅ Back</a>
+</div>
+</body>
+</html>
